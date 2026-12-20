@@ -10,8 +10,6 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
-See [`Question-5.py`](Question-5.py)
-
 ```python
 men_stepped_on_the_moon = input("Enter a string: ")
 print(men_stepped_on_the_moon)
