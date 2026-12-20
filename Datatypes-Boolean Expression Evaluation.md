@@ -16,7 +16,7 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 
-See [`Question-1.py`](Question-1.py)
+See [`Question-2.py`](Question-2.py)
 
 ```python
 a = (0 == True)
@@ -32,7 +32,7 @@ print("d:", d)
 
 ## Output
 
-![Question-1.py Output](screenshots/Question-1.png)
+![Question-2.py Output](screenshots/Question-2.png)
 
 ## Result
 

@@ -13,7 +13,7 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 
-See [`Question-2.py`](Question-2.py)
+See [`Question-4.py`](Question-4.py)
 
 ```python
 a = int(input("Enter the real part: "))
@@ -27,7 +27,7 @@ print("Imaginary part:", x.imag)
 
 ## Output
 
-![Question-2.py Output](screenshots/Question-2.png)
+![Question-4.py Output](screenshots/Question-4.png)
 
 ## Result
 

@@ -10,7 +10,7 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
-See [`Question-4.py`](Question-4.py)
+See [`Question-5.py`](Question-5.py)
 
 ```python
 men_stepped_on_the_moon = input("Enter a string: ")
@@ -19,7 +19,7 @@ print(men_stepped_on_the_moon)
 
 ## Output
 
-![Question-4.py Output](screenshots/Question-4.png)
+![Question-5.py Output](screenshots/Question-5.png)
 
 ## Result
 

@@ -1,9 +1,6 @@
-a = (0 == True)
-b = (False == False)
-c = True + True
-d = False + 9
+a = int(input("Enter a number: "))
 
-print("a is", a)
-print("b is", b)
-print("c:", c)
-print("d:", d)
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")

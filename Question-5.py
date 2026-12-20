@@ -1,6 +1,2 @@
-a = int(input("Enter a number: "))
-
-if a % 2 == 0:
-    print("EVEN")
-else:
-    print("ODD")
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
